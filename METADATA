@@ -1,0 +1,19 @@
+name: "ouroboros"
+description: "Easy, safe self-referential struct generation."
+third_party {
+  url {
+    type: HOMEPAGE
+    value: "https://crates.io/crates/ouroboros"
+  }
+  url {
+    type: ARCHIVE
+    value: "https://static.crates.io/crates/ouroboros/ouroboros-0.15.5.crate"
+  }
+  version: "0.15.5"
+  license_type: NOTICE
+  last_upgrade_date {
+    year: 2023
+    month: 2
+    day: 15
+  }
+}
